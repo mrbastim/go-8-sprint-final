@@ -1,4 +1,4 @@
-module github.com/Yandex-Practicum/go-db-sql-final
+module github.com/mrbastim/go-8-sprint-final
 
 go 1.21
 
